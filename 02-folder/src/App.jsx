@@ -1,0 +1,18 @@
+import React from 'react'
+
+function App(){
+  return (
+    
+    <>
+      <div id='parent'>
+        <h1 id='child1'>Hello</h1>
+        <h2 id='child2'>kaise ho</h2>
+      </div>
+      <div id="chacha"></div>
+    </>
+    
+  )
+}
+
+
+export default App
